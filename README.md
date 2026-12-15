@@ -2,6 +2,10 @@
 
 Aplikasi daftar tugas sederhana bertema Natal yang dibuat dengan **React Native** dan **Expo**. Tugas disimpan secara lokal di perangkat menggunakan AsyncStorage, sehingga tetap tersedia setelah aplikasi ditutup dan dibuka kembali.
 
+## 📸 Tampilan aplikasi
+
+![Screenshot aplikasi Daftar Tugas bertema Natal](assets/Tampilan%20To%20Do%20App%20Tifa.jpeg)
+
 ## ✨ Fitur
 
 - **Tambah tugas** dengan judul yang tidak boleh kosong.
